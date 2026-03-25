@@ -14,7 +14,7 @@ Building the intersection of **Abstract Algebra** and **Systemic Security**. My 
 ### Technical Stack
 * **Math:** Representation Theory, Path Algebras, Code Theory.
 * **Engineering:** Python (Polars > Pandas), SQL, BigQuery, MLOps.
-* **Languages:** 🇪🇸 Spanish (Native) | 🇺🇸 English (Fluent) | 🇮🇹 Italian | 🇧🇷 Portuguese (Learning).
+* **Languages:** 🇪🇸 Spanish (Native) | 🇺🇸 English (Fluent) | 🇮🇹 Italian (Fluent)| 🇧🇷 Portuguese (Learning).
 
 ---
 📫 [LinkedIn](https://www.linkedin.com/in/juan-david-camacho-data-python-matematicas/) | 📝 [Substack]()
