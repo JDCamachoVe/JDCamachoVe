@@ -17,4 +17,4 @@ Building the intersection of **Abstract Algebra** and **Systemic Security**. My 
 * **Languages:** 🇪🇸 Spanish (Native) | 🇺🇸 English (Fluent) | 🇮🇹 Italian (Fluent)| 🇧🇷 Portuguese (Learning).
 
 ---
-📫 [LinkedIn](https://www.linkedin.com/in/juan-david-camacho-data-python-matematicas/) | 📝 [Substack]()
+📫 [LinkedIn](https://www.linkedin.com/in/juan-david-camacho-data-python-matematicas/) | 📝 [Orcid](https://orcid.org/0000-0003-2475-6227)
